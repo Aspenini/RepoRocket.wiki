@@ -53,6 +53,6 @@ Applied images live under `saves/reporocket/artwork/`. Previews are cached under
 
 ---
 
-- [Home](Home.md)
-- [Themes and Customization](Themes-and-Customization.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Home](Home)
+- [Themes and Customization](Themes-and-Customization)
+- [Troubleshooting](Troubleshooting)
