@@ -40,7 +40,7 @@ danger-text-color: "#ff5a5a"
 
 ## Next pages
 
-- [Usage](Usage.md)
-- [Building from Source](Building-from-Source.md)
-- [Troubleshooting](Troubleshooting.md)
-- [FAQ](FAQ.md)
+- [Usage](Usage)
+- [Building from Source](Building-from-Source)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
