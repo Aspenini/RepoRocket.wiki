@@ -26,6 +26,6 @@ On first launch, RepoRocket creates required runtime folders and config files:
 
 ## Next pages
 
-- [Building from Source](Building-from-Source.md)
-- [Usage](Usage.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Building from Source](Building-from-Source)
+- [Usage](Usage)
+- [Troubleshooting](Troubleshooting)
