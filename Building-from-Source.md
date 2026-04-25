@@ -32,7 +32,7 @@ scripts\compile_windows.bat
 
 ## Next pages
 
-- [Installation](Installation.md)
-- [Usage](Usage.md)
-- [Themes and Customization](Themes-and-Customization.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Installation](Installation)
+- [Usage](Usage)
+- [Themes and Customization](Themes-and-Customization)
+- [Troubleshooting](Troubleshooting)
