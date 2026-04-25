@@ -6,7 +6,7 @@ RepoRocket is a native Rust + Slint desktop launcher for finding, downloading, o
 
 ## Start here
 
-- [Installation](Installation.md)
+- [Installation](Installation)
 - [Building from Source](Building-from-Source.md)
 - [Usage](Usage.md) — search, downloads, library, cloud saves, artwork
 - [Themes and Customization](Themes-and-Customization.md)
